@@ -2,8 +2,8 @@
 import React, { useEffect, useState } from "react";
 
 
-import { baseURL } from "../services/baseURL";
-import { getAllBooks } from "../services/allAPI";
+import { baseURL } from "./services/baseURL";
+import { getAllBooks } from "./services/allApi";
 import Header from "./Components/Header";
 import Footer from "./Components/Footer";
 

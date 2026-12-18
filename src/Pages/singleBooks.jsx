@@ -5,10 +5,10 @@ import { Link, useParams } from "react-router-dom";
 import { toast } from "react-toastify";
 
 import { baseURL } from "../services/baseURL";
-import { getSingleBook, buyBook } from "../services/allAPI";
+import { getSingleBook, buyBook } from "./services/allApi";
 import {loadStripe} from '@stripe/stripe-js';
-import Header from "../components/Header";
-import Footer from "../components/Footer";
+import Header from "./Components/Header";
+import Footer from "./Components/Footer";
 
 
 

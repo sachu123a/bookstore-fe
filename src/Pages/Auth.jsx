@@ -3,7 +3,7 @@ import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faUser } from "@fortawesome/free-solid-svg-icons";
 import { Link, useNavigate } from "react-router-dom";
 import { toast } from "react-toastify";
-import { loginUser, register, googleLoginApi } from "../services/allAPI";
+import { loginUser, register, googleLoginApi } from "./services/allApi";
 
 //Google authentication function
 import { GoogleLogin } from "@react-oauth/google";
