@@ -3,14 +3,14 @@ import React, { useState } from 'react'
 
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
 import { faCircleCheck, faEdit, faUpload } from '@fortawesome/free-solid-svg-icons'
-import Header from '../Components/Header'
+import Header from './Components/Header'
 import { Button } from 'flowbite-react'
-import SellBook from '../Components/Sellbook'
+import SellBook from './Components/Sellbook'
 
 import PurchaseHistory from '../Components/PurchaseHistory'
-import Bookstatus from '../Components/Bookstatus'
-import Editcomponenet from '../Components/Editcomponenet'
-import Footer from '../Components/Footer'
+import Bookstatus from './Components/Bookstatus'
+import Editcomponenet from './Components/Editcomponenet'
+import Footer from './Components/Footer'
 
 
 const Profile = () => {
