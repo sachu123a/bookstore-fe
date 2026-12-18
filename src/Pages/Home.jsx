@@ -2,10 +2,11 @@
 import React, { useEffect, useState } from "react";
 
 
-import { baseURL } from "./services/baseURL";
-import { getAllBooks } from "./services/allApi";
-import Header from "./Components/Header";
-import Footer from "./Components/Footer";
+import { baseURL } from "../services/baseURL";
+
+import Header from "../Components/Header";
+import Footer from "../Components/Footer";
+import { getAllBooks } from "../services/allAPI";
 
 const Home = () => {
 

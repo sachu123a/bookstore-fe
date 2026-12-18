@@ -5,7 +5,8 @@ import { Link } from 'react-router-dom'
 import { Card } from 'flowbite-react'
 
 import { toast } from 'react-toastify'
-import { getAllBooks } from './services/allApi'
+import { getAllBooks } from '../services/allAPI'
+
 
 
 const Books = () => {

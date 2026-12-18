@@ -4,7 +4,7 @@ import { Button, Modal, ModalBody, ModalFooter, ModalHeader } from "flowbite-rea
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faEdit, faPencil } from '@fortawesome/free-solid-svg-icons';
 import { toast } from 'react-toastify';
-import { updateProfile } from '../services/AllApi';
+import { updateProfile } from './services/AllApi';
 
 
 const Editcomponenet = () => {

@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react'
 import { toast } from 'react-toastify'
-import { deleteBook, getBookStatus } from '../services/AllApi'
+import { deleteBook, getBookStatus } from './services/AllApi'
 import { Card } from 'flowbite-react'
 
 const BookStatus = () => {
